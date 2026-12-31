@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A Little Surprise for You ♡</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- HALAMAN 1: SECRET CODE -->
+    <section id="secret-page" class="page active">
+        <div class="container">
+            <p class="small-title">A LITTLE SURPRISE FOR YOU</p>
+            <h1>Pilih Kata Kunci</h1>
+            <p>buat buka hadia kecil buat kamu ♡</p>
+
+            <div class="code-grid">
+                <button onclick="checkCode('150926')">150926</button>
+                <button onclick="checkCode('281225')">281225</button>
+                <button onclick="checkCode('050926')">050926</button>
+                <button onclick="checkCode('250926')">250926</button>
+                <button onclick="checkCode('020926')">020926</button>
+                <button onclick="checkCode('151026')">151026</button>
+            </div>
+
+            <p id="code-message"></p>
+        </div>
+    </section>
+
+    <!-- HALAMAN 2: PEMBUKAAN -->
+    <section id="welcome-page" class="page">
+        <div class="container">
+            <p class="small-title">A LITTLE SURPRISE FOR YOU</p>
+            <h1>Finally, you're here lovv♡</h1>
+            <p>Ada sesuatu kecil yang udah aku siapin buat kamu.</p>
+            <button class="main-button" onclick="showPage('memories-page')">
+                Let's Continue ♡
+            </button>
+        </div>
+    </section>
+
+    <!-- HALAMAN 3: GALERI FOTO -->
+<section id="memories-page" class="page">
+    <div class="container">
+        <p class="small-title">OUR LITTLE MEMORIES</p>
+
+        <h1>Every picture has a story ♡</h1>
+
+        <p>
+            Beberapa momen kecil yang punya
+            arti besar buat aku.
+        </p>
+
+        <div id="photo-gallery" class="gallery">
+
+            <div class="photo-card">
+    <img src="images/foto6.jpeg" alt="Foto pertama kita" onclick="openPhoto(this)">
+    <p>foto pertama kita ♡</p>
+</div>
+
+<div class="photo-card">
+    <img src="images/foto7.jpeg" alt="Foto kenangan" onclick="openPhoto(this)">
+    <p>foto pertama lagi yaa ❤️</p>
+</div>
+
+<div class="photo-card">
+    <img src="images/foto5.jpeg" alt="Pertama kali main" onclick="openPhoto(this)">
+    <p>pertama kali main</p>
+</div>
+
+<div class="photo-card">
+    <img src="images/foto4.jpeg" alt="Lebaran bersama" onclick="openPhoto(this)">
+    <p>lebaran bareng pertama</p>
+</div>
+
+<div class="photo-card">
+    <img src="images/foto2.jpeg" alt="Kenangan bersama" onclick="openPhoto(this)">
+    <p>sarangaaannn ♡</p>
+</div>
+
+<div class="photo-card">
+    <img src="images/foto3.jpeg" alt="Foto favorit" onclick="openPhoto(this)">
+    <p>suka banget foto ini</p>
+</div>
+
+<div class="photo-card">
+    <img src="images/foto1.jpeg" alt="Foto oleh Juna" onclick="openPhoto(this)">
+    <p>difotoin juna</p>
+</div>
+
+<div class="photo-card">
+    <img src="images/foto8.jpeg" alt="Kenangan lucu" onclick="openPhoto(this)">
+    <p>lucu banget inii</p>
+</div>
+
+<div class="photo-card">
+    <img src="images/foto9.jpeg" alt="Kenangan kesukaan" onclick="openPhoto(this)">
+    <p>hehe suka akuu</p>
+</div>
+
+<div class="photo-card">
+    <img src="images/foto10.jpeg" alt="Ingin bermain lagi" onclick="openPhoto(this)">
+    <p>pengen main lagii ♡</p>
+</div>
+
+        </div>
+
+        <button class="main-button"
+            onclick="showPage('letter-page')">
+            Next ♡
+        </button>
+
+    </div>
+</section>
+
+    <!-- HALAMAN 4: SURAT -->
+    <section id="letter-page" class="page">
+        <div class="container">
+            <p class="small-title">A LETTER FOR YOU</p>
+            <h1>Halo Sayang ♡</h1>
+            <p>
+                Happy Birthday Sayang! Semoga hari ini jadi
+                salah satu hari yang paling indah buat kamu dan banyak keberuntungan buat kamu hari ini, aku selalu berharap kamu selalu bahagia sayaangg.
+                Aku mau sedikit cerita...
+            </p>
+
+            <button class="main-button" onclick="showPage('final-page')">
+                One Last Surprise ♡
+            </button>
+        </div>
+    </section>
+
+    <!-- HALAMAN 5: KEJUTAN TERAKHIR -->
+<section id="final-page" class="page">
+    <div class="container">
+
+        <p class="small-title">ONE LAST SURPRISE</p>
+
+        <h1>A Little Gift for You ♡</h1>
+
+        <button class="main-button" onclick="openLetter()">
+            Open Your Letter 🎁
+        </button>
+
+        <div id="birthday-letter" class="birthday-letter">
+
+            <h2>For You, My Favorite Person ♡</h2>
+
+            <div class="letter-content">
+
+                <p>
+                Halo sayaangg, selamat ulang tahun yaa ♡
+                </p>
+
+                <p>
+                Semoga dengan bertambahnya usia ini kamu bisa lebih baik lagi sayaangg, untukmu, untuk keluargamu, dan untukku. Aku berharap kamu selalu sehat, selalu banyak rezeki, dan selalu bahagia sayaangg.
+                </p>
+
+                <p>
+                Sayaangg terimakasih sudah bertahan selama ini buat kamu, kamu selalu bekerja keras atas hidupmu. Aku selalu bangga atas pencapaianmu, semoga setelah banyak pengorbanan yang kamu berikan, kamu bisa mencapai apa yang kamu impikan sayaangg. Buat bangga keluargamu sayang, buat bangga kamu jugaa, aku selalu dukung kamu, jangan pernah nyerah ya sayaanggg.
+                </p>
+
+                <p>
+                Dan terimakasih sayang udah selalu ada buat aku, kamu selalu dukung aku, kamu selalu temenin aku, kamu selalu sayang sama aku. Aku sayang sama kamu, maaf ya sayang kalo aku masih selalu buat salah, masih selalu kecewain kamu, maaf untuk semuanyaa sayaangg.
+                </p>
+
+                <p>
+                Aku selalu mau sama kamu sayangg, pengen bareng terus, pengen disamping kamu teruss, jika another life itu beneran ada aku berharap kita bersama in another life.
+                </p>
+
+                <p>
+                Udah sayang itu aja yang mau aku sampaikan, pliss sayang jangan disuruh buat ucapin ulang yaaa, ini ae aku ngetik e sambil nangiss heheheee, maaf ya kalo kata-katanya berantakan.
+                </p>
+
+                <p>
+                Sekali lagi selamat ulang tahun ya sayaangkuuu, bahagia selalu sayaangg.
+                </p>
+
+                <p>
+                I will always love you sayaanggg ♡
+                </p>
+
+            </div>
+        </div>
+
+    </div>
+</section>
+
+    <script src="script.js"></script>
+    <div id="photo-modal" class="photo-modal" onclick="closePhoto()">
+    <span class="close-photo">&times;</span>
+    <img id="expanded-photo" src="" alt="Foto kenangan">
+</div>
+</body>
+</html>
